@@ -10,8 +10,6 @@ A compact PCB designed in KiCad to control a 5 V electromagnetic buzzer using a 
 |---|---|
 | Dimensions | 30 × 30 mm |
 | Layers | 2 |
-| Board thickness | 1.6 mm |
-| Copper thickness | 1 oz (35 µm) |
 | Supply voltage | 5 V |
 | GPIO voltage | 3.3 V |
 | Nominal buzzer current | 80 mA |
